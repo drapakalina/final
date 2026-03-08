@@ -21,7 +21,7 @@ print("Ціна даної машини-",porsche)
 
 def func():
     Salary = int(input("Введіть вашу зарплату-"))
-    Percent = int(input("Скільки ви витрачаєте за місять на базові потреби-"))
+    Percent = int(input("Скільки ви витрачаєте за місять віцотків на базові потреби-"))
     Save = Salary - (Percent / 100 * Salary)
     porschee = int(porsche.replace(" ",""))
 
