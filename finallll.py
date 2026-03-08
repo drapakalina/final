@@ -17,7 +17,7 @@ for parse_elem_1 in response_parse:
                 res_parse_list.append(parse_elem_2)
 
 porsche = res_parse_list[0]
-print("Ціна даної машини-",porsche)
+print("Ціна porsche-",porsche)
 
 def func():
     Salary = int(input("Введіть вашу зарплату-"))
